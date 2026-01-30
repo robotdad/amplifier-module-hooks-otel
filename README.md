@@ -14,10 +14,10 @@ OpenTelemetry instrumentation hook for Amplifier. Captures traces, span events, 
 
 ```bash
 # From git (development)
-uv pip install git+https://github.com/microsoft/amplifier-module-hooks-otel
+uv pip install git+https://github.com/robotdad/amplifier-module-hooks-otel
 
 # With Azure Monitor support
-uv pip install "git+https://github.com/microsoft/amplifier-module-hooks-otel[azure]"
+uv pip install "git+https://github.com/robotdad/amplifier-module-hooks-otel[azure]"
 ```
 
 ## Quick Start
